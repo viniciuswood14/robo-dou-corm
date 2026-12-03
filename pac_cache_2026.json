@@ -2,46 +2,46 @@
   "123G": {
     "loa": 195527526,
     "loa_mais_credito": 282234777,
-    "empenhado": 205078295,
-    "liquidado": 176171097,
-    "pago": 173738559,
+    "empenhado": 205083618,
+    "liquidado": 176171126,
+    "pago": 176079821,
     "Acao_cod": "123G",
-    "dotacao_disponivel": 77156482
+    "dotacao_disponivel": 77151159
   },
   "123H": {
     "loa": 235102387,
     "loa_mais_credito": 305319888,
-    "empenhado": 309965071,
-    "liquidado": 303312776,
-    "pago": 303239247,
+    "empenhado": 310306315,
+    "liquidado": 303681259,
+    "pago": 303606078,
     "Acao_cod": "123H",
-    "dotacao_disponivel": -4645183
+    "dotacao_disponivel": -4986427
   },
   "123I": {
     "loa": 281776895,
     "loa_mais_credito": 385252143,
-    "empenhado": 130918686,
-    "liquidado": 123081860,
-    "pago": 122593406,
+    "empenhado": 131007778,
+    "liquidado": 123157567,
+    "pago": 122884158,
     "Acao_cod": "123I",
-    "dotacao_disponivel": 254333457
+    "dotacao_disponivel": 254244365
   },
   "14T7": {
     "loa": 776782534,
     "loa_mais_credito": 1146382484,
-    "empenhado": 533124438,
-    "liquidado": 472921081,
-    "pago": 449847634,
+    "empenhado": 534199634,
+    "liquidado": 476518094,
+    "pago": 451163760,
     "Acao_cod": "14T7",
-    "dotacao_disponivel": 613258046
+    "dotacao_disponivel": 612182850
   },
   "1N47": {
     "loa": 162360344,
     "loa_mais_credito": 162360344,
-    "empenhado": 90044416,
-    "liquidado": 49104894,
-    "pago": 48239630,
+    "empenhado": 90094324,
+    "liquidado": 49119962,
+    "pago": 48255431,
     "Acao_cod": "1N47",
-    "dotacao_disponivel": 72315928
+    "dotacao_disponivel": 72266020
   }
 }
